@@ -1,14 +1,14 @@
-## Overview
+# Overview
 
 Bloglr is a very small sample blog application built around the Java EE platform that runs on the Glassfish Application Server. MySQL datasource is used as the backend storage persistence.
 
 ## Technology Stack
 
 * JSF
-* JPA
-* JTA
 * CDI
+* JTA
 * EJB
+* JPA
 
 ## Architecture
 
