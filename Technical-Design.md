@@ -14,6 +14,8 @@ Bloglr is a very small sample blog application built around the Java EE platform
 
 A multi-tiered web application where JSF is the primary focused. As JSF is a component-oriented based web application framework by nature, this whole application follows a Component Based Architecture. 
 
+![Architecture Diagram](https://raw.githubusercontent.com/colinbut/bloglr/master/doc/architecture.png)
+
 ### Web Tier
 
 JSF (Java Server Faces) is used at the presentation layer. Views are implemented using classic HTML and CSS. Data to be presented are represented in the Viewmodel where DTO (Data Transfer Objects) are used. 
