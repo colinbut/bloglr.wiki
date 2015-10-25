@@ -21,15 +21,26 @@ JSF (Java Server Faces) is used at the presentation layer. Views are implemented
 ### Business Tier
 
 Model:
-CDI (Context & Dependency Injection) is used for implementation application business logic using Managed Beans and Dependency Injection techniques. 
+
+CDI (Context & Dependency Injection) is used for implementing application business logic using Managed Beans and Dependency Injection techniques. 
 
 EJB (Enterprise JavaBeans) is further used to provide an extra layer of abstraction between the BO (Business Objects) and the PO (Persistence Objects). 
 
 It is not recommended to be mixing CDI with EJB since CDI is the way forward which many believe plus EJB is heading to be obsolete. Although, this is still subject to much debate in the Java EE community. 
 
 Transactions:
+
 JTA (Java Transaction API) is also used in the BO to demarcate transactions. EJBs are transactional by nature however. 
 
 ### Persistence Tier 
 
 JPA (Java Persistence API) is used for the Object-Relational mapping between the RDBMS and the Application domain model entity objects. Hibernate is used as the JPA implementation.
+
+
+### Domain Model
+
+A hybrid Model-Entity domain is used. The choice for this was mainly to provide separation of concerns thus decoupling each component from others since each of them will be running in each individual physical server when the application is scaled up. This means there is a requirement for the transformation between the different variations of the model objects in each object graph.
+
+### Caching
+
+TBD - A cache mechanism will be used in future. 
